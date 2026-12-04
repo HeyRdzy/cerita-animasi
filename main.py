@@ -5,17 +5,17 @@ Writes one short story (Bahasa Indonesia) to /output/entry.txt.
 """
 import os
 
-STORY = """Setiap pagi, Nara menggambar di trotoar depan warung ibunya: kucing oranye, bangau berkaki satu, dan seekor paus yang ekornya tidak muat di trotoar.
+STORY = """Setiap pagi, Nara menggambar di trotoar depan warung ibu: kucing oranye, bangau berkaki satu, dan seekor paus yang ekornya tidak muat di trotoar.
 
-Setiap malam, Pak Darman menyapu semuanya. Suatu malam, sapunya ragu di ekor paus. Sapunya meninggalkan bekas abu-abu, embernya berdenting, dan Nara mengintip dari balik pintu warung sambil menggenggam kapur sampai jarinya putih.
+Setiap malam, Pak Darman menyapu semuanya. Suatu malam, sapunya ragu di ekor paus. Sapunya meninggalkan bekas abu-abu, embernya berdenting, dan Nara mengintip dari balik pintu sambil menggenggam kapur sampai jarinya putih.
 
 Suatu pagi Nara menggambar ayahnya, dari foto kusut di dompet ibu: topi lusuh, senyum miring, perahu kecil di belakang bahunya.
 
-Malam itu hujan turun deras. Nara menutup pintu warung rapat-rapat.
+Malam itu hujan deras. Nara menutup pintu rapat-rapat.
 
-Pagi harinya, Pak Darman tertidur di trotoar, payung terbuka di atas gambar ayah Nara, bajunya basah kuyup, kapurnya kering. Ia mengenal topi itu: dulu ia melaut bersama ayah Nara, sebelum laut mengambilnya.
+Paginya, Pak Darman tertidur di trotoar, payung terbuka di atas gambar ayah Nara, bajunya basah kuyup, kapurnya kering. Jarinya menyentuh perahu kecil itu, lalu ia melepas topi lusuhnya dan meletakkannya di samping gambar itu.
 
-Nara mengambil kapur putih, menggambar payung kecil di atas kepala Pak Darman, lalu duduk di sampingnya sampai ia bangun. Sejak hari itu, sapu Pak Darman selalu berhenti di ekor paus."""
+Nara mengambil kapur, menggambar payung kecil di atas kepala Pak Darman, lalu duduk di sampingnya. Sejak hari itu, sapu Pak Darman selalu berhenti di ekor paus, dan pausnya tumbuh sedikit setiap pagi."""
 
 def main():
     os.makedirs("/output", exist_ok=True)
