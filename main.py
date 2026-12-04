@@ -7,7 +7,7 @@ import os
 
 STORY = """Setiap pagi, Nara menggambar di trotoar depan warung ibunya: kucing oranye, bangau berkaki satu, dan seekor paus yang ekornya tidak muat di trotoar.
 
-Setiap malam, Pak Darman menyapu semuanya. Sapunya meninggalkan bekas abu-abu, embernya berdenting, dan Nara mengintip dari balik pintu warung sambil menggenggam kapur sampai jarinya putih.
+Setiap malam, Pak Darman menyapu semuanya. Suatu malam, sapunya ragu di ekor paus. Sapunya meninggalkan bekas abu-abu, embernya berdenting, dan Nara mengintip dari balik pintu warung sambil menggenggam kapur sampai jarinya putih.
 
 Suatu pagi Nara menggambar ayahnya, dari foto kusut di dompet ibu: topi lusuh, senyum miring, perahu kecil di belakang bahunya.
 
